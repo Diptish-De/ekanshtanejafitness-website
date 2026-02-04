@@ -1,0 +1,1067 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description"
+    content="The DIY Programme - Master your diet and workout routine with the revolutionary 4 Pillar Integration Method. Transform your body or get 100% money back!">
+  <meta name="keywords" content="fitness, fat loss, muscle building, nutrition, workout, DIY, transformation">
+  <meta name="author" content="Ekansh Taneja Fitness">
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="The DIY Programme - Transform Your Body">
+  <meta property="og:description"
+    content="Master the 4 Pillar Integration Method for sustainable fat loss and muscle building.">
+  <meta property="og:type" content="website">
+
+  <title>The DIY Programme | Ekansh Taneja Fitness</title>
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/svg+xml"
+    href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>💪</text></svg>">
+
+  <!-- Stylesheets -->
+  <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+  <!-- Header -->
+  <header class="header" id="header">
+    <div class="container">
+      <a href="#" class="logo">ETF</a>
+
+      <nav class="nav">
+        <ul class="nav-links">
+          <li><a href="#problem">Why DIY?</a></li>
+          <li><a href="#curriculum">Curriculum</a></li>
+          <li><a href="#testimonials">Results</a></li>
+          <li><a href="#pricing">Pricing</a></li>
+          <li><a href="#faq">FAQ</a></li>
+        </ul>
+        <a href="#pricing" class="btn btn-primary">Get Started</a>
+      </nav>
+
+      <div class="mobile-toggle" id="mobileToggle">
+        <span></span>
+        <span></span>
+        <span></span>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Menu -->
+  <div class="mobile-menu" id="mobileMenu">
+    <span class="close-btn" id="closeMenu">✕</span>
+    <a href="#problem">Why DIY?</a>
+    <a href="#curriculum">Curriculum</a>
+    <a href="#testimonials">Results</a>
+    <a href="#pricing">Pricing</a>
+    <a href="#faq">FAQ</a>
+    <a href="#pricing" class="btn btn-primary">Get Started</a>
+  </div>
+
+  <!-- Urgency Banner -->
+  <div class="urgency-banner" id="urgencyBanner">
+    <div class="container">
+      <div class="urgency-content">
+        <div class="urgency-text">
+          <span class="fire-icon">🔥</span>
+          <span><strong>FLASH SALE ENDS IN:</strong></span>
+        </div>
+        <div class="countdown" id="countdown">
+          <div class="countdown-item">
+            <span class="countdown-num" id="hours">23</span>
+            <span class="countdown-label">Hours</span>
+          </div>
+          <div class="countdown-item">
+            <span class="countdown-num" id="minutes">59</span>
+            <span class="countdown-label">Mins</span>
+          </div>
+          <div class="countdown-item">
+            <span class="countdown-num" id="seconds">59</span>
+            <span class="countdown-label">Secs</span>
+          </div>
+        </div>
+        <div class="live-viewers">
+          <span class="pulse-dot"></span>
+          <span id="viewerCount">47</span> people viewing right now
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Hero Section -->
+  <section class="hero" id="hero">
+    <div class="container">
+      <div class="hero-content">
+        <div class="hero-badge">Limited Time: 80% OFF</div>
+
+        <h1>
+          <span>Master The</span>
+          <span class="gradient-text">4 Pillar Integration</span>
+          <span>Method</span>
+        </h1>
+
+        <p class="hero-description">
+          The revolutionary fat loss strategy that guarantees results. Transform your body once and never look back – or
+          get 100% of your money back.
+        </p>
+
+        <div class="hero-cta">
+          <a href="#pricing" class="btn btn-primary btn-large">
+            Claim 80% Off Now
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M5 12h14M12 5l7 7-7 7" />
+            </svg>
+          </a>
+          <a href="#curriculum" class="btn btn-secondary btn-large">See Curriculum</a>
+        </div>
+
+        <div class="hero-stats">
+          <div class="stat-item">
+            <div class="stat-number">2,500+</div>
+            <div class="stat-label">Students Enrolled</div>
+          </div>
+          <div class="stat-item">
+            <div class="stat-number">98%</div>
+            <div class="stat-label">Success Rate</div>
+          </div>
+          <div class="stat-item">
+            <div class="stat-number">50+</div>
+            <div class="stat-label">Video Lessons</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-visual">
+        <div class="hero-image-wrapper">
+          <img src="hero-image.jpg" alt="Transformation Results" class="hero-image" id="heroImage">
+        </div>
+
+        <div class="floating-card card-1">
+          <div class="icon">🎯</div>
+          <div class="text">Science-Based</div>
+          <div class="subtext">Proven Methods</div>
+        </div>
+
+        <div class="floating-card card-2">
+          <div class="icon">⚡</div>
+          <div class="text">Fast Results</div>
+          <div class="subtext">See changes in weeks</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- BMI Calculator Section -->
+  <section class="section bmi-section" id="bmi">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag">Free Tool</span>
+        <h2>Check Your <span class="gradient-text">BMI Score</span> First</h2>
+        <p>Find out where you stand and get a personalized recommendation</p>
+      </div>
+
+      <div class="bmi-calculator glass-card reveal">
+        <div class="bmi-inputs">
+          <div class="unit-toggle">
+            <button class="unit-btn active" data-unit="metric">Metric (cm/kg)</button>
+            <button class="unit-btn" data-unit="imperial">Imperial (ft/lbs)</button>
+          </div>
+
+          <div class="input-group" id="heightGroup">
+            <label for="height" id="heightLabel">Height (cm)</label>
+            <div class="input-row" id="heightInputs">
+              <input type="number" id="height" placeholder="e.g., 170" min="100" max="250">
+            </div>
+          </div>
+          <div class="input-group">
+            <label for="weight" id="weightLabel">Weight (kg)</label>
+            <input type="number" id="weight" placeholder="e.g., 70" min="30" max="300">
+          </div>
+          <button class="btn btn-primary" id="calculateBmi">
+            Calculate My BMI
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M5 12h14M12 5l7 7-7 7" />
+            </svg>
+          </button>
+        </div>
+
+        <div class="bmi-result" id="bmiResult">
+          <div class="bmi-score-container">
+            <div class="bmi-score" id="bmiScore">--</div>
+            <div class="bmi-category" id="bmiCategory">Enter your details</div>
+          </div>
+          <div class="bmi-meter">
+            <div class="meter-bar">
+              <div class="meter-fill" id="meterFill"></div>
+              <div class="meter-pointer" id="meterPointer"></div>
+            </div>
+            <div class="meter-labels">
+              <span>Underweight</span>
+              <span>Normal</span>
+              <span>Overweight</span>
+              <span>Obese</span>
+            </div>
+          </div>
+          <div class="bmi-recommendation" id="bmiRecommendation">
+            <p>The DIY Programme can help you reach your ideal weight with personalized nutrition and workout plans.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Calorie Calculator Section -->
+  <section class="section calorie-section" id="calories">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag">Free Tool</span>
+        <h2>Calculate Your <span class="gradient-text">Daily Calories</span></h2>
+        <p>Find out exactly how much you need to eat to reach your goals</p>
+      </div>
+
+      <div class="calorie-calculator glass-card reveal">
+        <div class="calorie-inputs">
+          <div class="input-row-full">
+            <div class="input-group">
+              <label>Age</label>
+              <input type="number" id="age" placeholder="25" min="15" max="80">
+            </div>
+            <div class="input-group">
+              <label>Gender</label>
+              <select id="gender">
+                <option value="male">Male</option>
+                <option value="female">Female</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="input-row-full">
+            <div class="input-group">
+              <label>Height (cm)</label>
+              <input type="number" id="calorieHeight" placeholder="170" min="100" max="250">
+            </div>
+            <div class="input-group">
+              <label>Weight (kg)</label>
+              <input type="number" id="calorieWeight" placeholder="70" min="30" max="300">
+            </div>
+          </div>
+
+          <div class="input-group">
+            <label>Activity Level</label>
+            <select id="activity">
+              <option value="1.2">Sedentary (desk job)</option>
+              <option value="1.375">Light (exercise 1-3x/week)</option>
+              <option value="1.55" selected>Moderate (exercise 3-5x/week)</option>
+              <option value="1.725">Active (exercise 6-7x/week)</option>
+              <option value="1.9">Very Active (intense daily)</option>
+            </select>
+          </div>
+
+          <div class="input-group">
+            <label>Your Goal</label>
+            <div class="goal-buttons">
+              <button class="goal-btn" data-goal="lose">🔥 Lose Fat</button>
+              <button class="goal-btn active" data-goal="maintain">⚖️ Maintain</button>
+              <button class="goal-btn" data-goal="gain">💪 Build Muscle</button>
+            </div>
+          </div>
+
+          <button class="btn btn-primary" id="calculateCalories">
+            Calculate My Targets
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M5 12h14M12 5l7 7-7 7" />
+            </svg>
+          </button>
+        </div>
+
+        <div class="calorie-result" id="calorieResult">
+          <div class="macro-cards">
+            <div class="macro-card calories-card">
+              <div class="macro-icon">🔥</div>
+              <div class="macro-value" id="dailyCalories">--</div>
+              <div class="macro-label">Daily Calories</div>
+            </div>
+            <div class="macro-card protein-card">
+              <div class="macro-icon">🥩</div>
+              <div class="macro-value" id="dailyProtein">--</div>
+              <div class="macro-label">Protein (g)</div>
+            </div>
+            <div class="macro-card carbs-card">
+              <div class="macro-icon">🍚</div>
+              <div class="macro-value" id="dailyCarbs">--</div>
+              <div class="macro-label">Carbs (g)</div>
+            </div>
+            <div class="macro-card fats-card">
+              <div class="macro-icon">🥑</div>
+              <div class="macro-value" id="dailyFats">--</div>
+              <div class="macro-label">Fats (g)</div>
+            </div>
+          </div>
+          <div class="calorie-cta">
+            <p>Get personalized meal plans matching these exact macros in the DIY Programme!</p>
+            <a href="#pricing" class="btn btn-primary">Get My Custom Plan</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Problem Section -->
+  <section class="section problem" id="problem">
+    <div class="container">
+      <div class="problem-content">
+        <div class="problem-text reveal">
+          <span class="section-tag">The Problem</span>
+          <h2>Stuck in a <span class="gradient-text">Never-Ending Loop</span> of Failed Attempts?</h2>
+          <p>You want to transform but nothing seems to work. You've tried everything — crash diets, random workout
+            plans, expensive supplements — but the results never last.</p>
+
+          <ul class="pain-points">
+            <li>
+              <span class="icon">😫</span>
+              <span class="text">Eating bland, boring food that makes you miserable</span>
+            </li>
+            <li>
+              <span class="icon">💸</span>
+              <span class="text">Wasting money on coaches who give cookie-cutter plans</span>
+            </li>
+            <li>
+              <span class="icon">🔄</span>
+              <span class="text">Yo-yo dieting that destroys your metabolism</span>
+            </li>
+            <li>
+              <span class="icon">❓</span>
+              <span class="text">Confused by conflicting fitness advice everywhere</span>
+            </li>
+          </ul>
+        </div>
+
+        <div class="problem-visual reveal">
+          <div class="comparison-cards">
+            <div class="comparison-card bad">
+              <h4>❌ Option 1: Hire a Coach</h4>
+              <p>Pay ₹20,000+/month for bland meal plans and one-size-fits-all workouts.</p>
+            </div>
+
+            <div class="comparison-card bad">
+              <h4>❌ Option 2: DIY Randomly</h4>
+              <p>Hope for the best, but when things fail, you don't know why or how to fix it.</p>
+            </div>
+
+            <div class="comparison-card best">
+              <h4>✅ Option 3: The DIY Programme</h4>
+              <p><strong>Best of both worlds.</strong> Get expert-crafted, flexible plans AND learn the science to
+                maintain results forever.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Testimonials -->
+  <section class="section testimonials" id="testimonials">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag">Real Results</span>
+        <h2>Success Stories From <span class="gradient-text">DIY Graduates</span></h2>
+        <p>Don't just take our word for it. See what our students have achieved.</p>
+      </div>
+
+      <div class="testimonials-grid">
+        <div class="glass-card testimonial-card reveal">
+          <div class="stars">★★★★★</div>
+          <p class="quote">"I lost 12 kgs in 3 months while eating foods I actually enjoy. The nutrition module alone is
+            worth 10x the price!"</p>
+          <div class="testimonial-author">
+            <div class="author-avatar">RK</div>
+            <div class="author-info">
+              <div class="name">Rahul Kumar</div>
+              <div class="result">Lost 12 kgs in 3 months</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="glass-card testimonial-card reveal">
+          <div class="stars">★★★★★</div>
+          <p class="quote">"Finally understood why my previous diets failed. The 4 Pillar method changed my entire
+            perspective on fitness."</p>
+          <div class="testimonial-author">
+            <div class="author-avatar">PS</div>
+            <div class="author-info">
+              <div class="name">Priya Sharma</div>
+              <div class="result">Transformed in 4 months</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="glass-card testimonial-card reveal">
+          <div class="stars">★★★★★</div>
+          <p class="quote">"The business module helped me start my own coaching. Now earning ₹2L/month thanks to this
+            course!"</p>
+          <div class="testimonial-author">
+            <div class="author-avatar">AV</div>
+            <div class="author-info">
+              <div class="name">Arjun Verma</div>
+              <div class="result">Built 6-figure business</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 12-Week Progress Simulator -->
+  <section class="section progress-simulator" id="simulator">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag">Visualize Your Journey</span>
+        <h2>See Your <span class="gradient-text">12-Week Transformation</span></h2>
+        <p>Drag the slider to preview your potential progress</p>
+      </div>
+
+      <div class="simulator-container glass-card reveal">
+        <div class="simulator-visual">
+          <div class="progress-stages">
+            <div class="stage-marker" data-week="0">
+              <span class="week-label">Week 0</span>
+              <span class="stage-emoji">😔</span>
+              <span class="stage-text">Starting Point</span>
+            </div>
+            <div class="stage-marker" data-week="4">
+              <span class="week-label">Week 4</span>
+              <span class="stage-emoji">💪</span>
+              <span class="stage-text">First Results</span>
+            </div>
+            <div class="stage-marker" data-week="8">
+              <span class="week-label">Week 8</span>
+              <span class="stage-emoji">🔥</span>
+              <span class="stage-text">Major Progress</span>
+            </div>
+            <div class="stage-marker" data-week="12">
+              <span class="week-label">Week 12</span>
+              <span class="stage-emoji">🏆</span>
+              <span class="stage-text">Transformed!</span>
+            </div>
+          </div>
+
+          <div class="simulator-slider-container">
+            <input type="range" id="weekSlider" min="0" max="12" value="0" class="week-slider">
+            <div class="slider-progress" id="sliderProgress"></div>
+          </div>
+
+          <div class="week-display">
+            <span class="current-week">Week <span id="currentWeek">0</span></span>
+          </div>
+        </div>
+
+        <div class="simulator-stats">
+          <div class="sim-stat">
+            <div class="sim-stat-value" id="simFatLoss">0</div>
+            <div class="sim-stat-label">kg Fat Lost</div>
+          </div>
+          <div class="sim-stat">
+            <div class="sim-stat-value" id="simMuscle">0</div>
+            <div class="sim-stat-label">kg Muscle Gained</div>
+          </div>
+          <div class="sim-stat">
+            <div class="sim-stat-value" id="simEnergy">50%</div>
+            <div class="sim-stat-label">Energy Level</div>
+          </div>
+          <div class="sim-stat">
+            <div class="sim-stat-value" id="simConfidence">50%</div>
+            <div class="sim-stat-label">Confidence</div>
+          </div>
+        </div>
+
+        <div class="simulator-message" id="simulatorMessage">
+          <p>🎯 This could be <strong>YOU</strong> in just 12 weeks with the DIY Programme!</p>
+          <a href="#pricing" class="btn btn-primary">Start My Transformation</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Before/After Transformations -->
+  <section class="section transformations" id="transformations">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag">Transformations</span>
+        <h2>Real <span class="gradient-text">Before & After</span> Results</h2>
+        <p>Drag the slider to see the incredible transformations</p>
+      </div>
+
+      <div class="transformation-grid reveal">
+        <div class="transformation-card">
+          <div class="ba-slider" id="baSlider1">
+            <div class="ba-image ba-before">
+              <img src="before1.png" alt="Before Transformation">
+              <span class="ba-label">Before</span>
+            </div>
+            <div class="ba-image ba-after">
+              <img src="after1.png" alt="After Transformation">
+              <span class="ba-label">After</span>
+            </div>
+            <div class="ba-handle">
+              <div class="ba-handle-line"></div>
+              <div class="ba-handle-circle">
+                <span>◀ ▶</span>
+              </div>
+              <div class="ba-handle-line"></div>
+            </div>
+          </div>
+          <div class="transformation-info">
+            <h4>Vikram S.</h4>
+            <p>Lost 18 kgs in 4 months</p>
+          </div>
+        </div>
+
+        <div class="transformation-card">
+          <div class="ba-slider" id="baSlider2">
+            <div class="ba-image ba-before">
+              <div class="ba-placeholder before">BEFORE</div>
+              <span class="ba-label">Before</span>
+            </div>
+            <div class="ba-image ba-after">
+              <div class="ba-placeholder after">AFTER</div>
+              <span class="ba-label">After</span>
+            </div>
+            <div class="ba-handle">
+              <div class="ba-handle-line"></div>
+              <div class="ba-handle-circle">
+                <span>◀ ▶</span>
+              </div>
+              <div class="ba-handle-line"></div>
+            </div>
+          </div>
+          <div class="transformation-info">
+            <h4>Neha M.</h4>
+            <p>Gained lean muscle in 3 months</p>
+          </div>
+        </div>
+
+        <div class="transformation-card">
+          <div class="ba-slider" id="baSlider3">
+            <div class="ba-image ba-before">
+              <div class="ba-placeholder before">BEFORE</div>
+              <span class="ba-label">Before</span>
+            </div>
+            <div class="ba-image ba-after">
+              <div class="ba-placeholder after">AFTER</div>
+              <span class="ba-label">After</span>
+            </div>
+            <div class="ba-handle">
+              <div class="ba-handle-line"></div>
+              <div class="ba-handle-circle">
+                <span>◀ ▶</span>
+              </div>
+              <div class="ba-handle-line"></div>
+            </div>
+          </div>
+          <div class="transformation-info">
+            <h4>Amit K.</h4>
+            <p>Complete body recomposition</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Course Curriculum -->
+  <section class="section curriculum" id="curriculum">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag">Curriculum</span>
+        <h2>Everything You Need to <span class="gradient-text">Master Your Transformation</span></h2>
+        <p>10+ comprehensive modules with 50+ expert video lessons.</p>
+      </div>
+
+      <div class="curriculum-accordion reveal">
+        <!-- Module 1 -->
+        <div class="accordion-item">
+          <div class="accordion-header">
+            <div class="accordion-title">
+              <span class="module-num">01</span>
+              <h4>Getting Started - Understanding Your WHY</h4>
+            </div>
+            <div class="accordion-meta">
+              <span class="lesson-count">6 Lessons</span>
+              <span class="accordion-icon">▼</span>
+            </div>
+          </div>
+          <div class="accordion-content">
+            <div class="accordion-body">
+              <ul class="lesson-list">
+                <li><span class="check">✓</span> Understanding Your WHY!</li>
+                <li><span class="check">✓</span> Brain Can Make You & Destroy You</li>
+                <li><span class="check">✓</span> Maintenance Calories & METABOLISM Explained</li>
+                <li><span class="check">✓</span> Understanding Your Body's Ability to Lose Fat & Gain Muscle</li>
+                <li><span class="check">✓</span> Tracking NEAT - Non Exercise Activity Thermogenesis</li>
+                <li><span class="check">✓</span> Module 1 Quiz</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+        <!-- Module 2 -->
+        <div class="accordion-item">
+          <div class="accordion-header">
+            <div class="accordion-title">
+              <span class="module-num">02</span>
+              <h4>Complete Nutrition Mastery</h4>
+            </div>
+            <div class="accordion-meta">
+              <span class="lesson-count">13 Lessons</span>
+              <span class="accordion-icon">▼</span>
+            </div>
+          </div>
+          <div class="accordion-content">
+            <div class="accordion-body">
+              <ul class="lesson-list">
+                <li><span class="check">✓</span> Basics of Nutrition - ETF</li>
+                <li><span class="check">✓</span> Setting Up Nutrition & Calories for Recovery</li>
+                <li><span class="check">✓</span> Calorie Cycling & Different Caloric States</li>
+                <li><span class="check">✓</span> PROTEIN - The Muscle Making Macromolecule</li>
+                <li><span class="check">✓</span> Fats: Functions, Types & Chemical Structures</li>
+                <li><span class="check">✓</span> Are You High Carb or High Fat?</li>
+                <li><span class="check">✓</span> Carbohydrates & It's Types</li>
+                <li><span class="check">✓</span> Get the LEANEST and HARDEST Physique</li>
+                <li><span class="check">✓</span> + 5 more lessons...</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+        <!-- Module 3 -->
+        <div class="accordion-item">
+          <div class="accordion-header">
+            <div class="accordion-title">
+              <span class="module-num">03</span>
+              <h4>Hypertrophy & Muscle Building</h4>
+            </div>
+            <div class="accordion-meta">
+              <span class="lesson-count">7 Lessons</span>
+              <span class="accordion-icon">▼</span>
+            </div>
+          </div>
+          <div class="accordion-content">
+            <div class="accordion-body">
+              <ul class="lesson-list">
+                <li><span class="check">✓</span> Grow Your Muscle Mass 3x Faster - Stimulation Method</li>
+                <li><span class="check">✓</span> Muscle Soreness vs Mechanical Tension</li>
+                <li><span class="check">✓</span> How Does a Muscle Contract</li>
+                <li><span class="check">✓</span> 5 Factors Determining Levels of Tension in a Muscle</li>
+                <li><span class="check">✓</span> Perfect Rep Range for REAL MUSCLE GAINS</li>
+                <li><span class="check">✓</span> Programming Variables for Tension Stimulus</li>
+                <li><span class="check">✓</span> Module Quiz</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+        <!-- Module 4 -->
+        <div class="accordion-item">
+          <div class="accordion-header">
+            <div class="accordion-title">
+              <span class="module-num">04</span>
+              <h4>Exercise Programming</h4>
+            </div>
+            <div class="accordion-meta">
+              <span class="lesson-count">8 Lessons</span>
+              <span class="accordion-icon">▼</span>
+            </div>
+          </div>
+          <div class="accordion-content">
+            <div class="accordion-body">
+              <ul class="lesson-list">
+                <li><span class="check">✓</span> Complete workout programming guide</li>
+                <li><span class="check">✓</span> Split routines for different goals</li>
+                <li><span class="check">✓</span> Progressive overload strategies</li>
+                <li><span class="check">✓</span> Periodization fundamentals</li>
+                <li><span class="check">✓</span> + 4 more lessons...</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+        <!-- Module 5 -->
+        <div class="accordion-item">
+          <div class="accordion-header">
+            <div class="accordion-title">
+              <span class="module-num">05</span>
+              <h4>Recipe Books & Meal Plans</h4>
+            </div>
+            <div class="accordion-meta">
+              <span class="lesson-count">15+ Plans</span>
+              <span class="accordion-icon">▼</span>
+            </div>
+          </div>
+          <div class="accordion-content">
+            <div class="accordion-body">
+              <ul class="lesson-list">
+                <li><span class="check">✓</span> Bodybuilding Cookbook</li>
+                <li><span class="check">✓</span> Pure Veg Diet Plans (1300-2000 kcal)</li>
+                <li><span class="check">✓</span> Non-Veg Muscle Meal Plans</li>
+                <li><span class="check">✓</span> No Whey Still Gains Cookbook</li>
+                <li><span class="check">✓</span> Navratri Special Diet Plan</li>
+                <li><span class="check">✓</span> Budget Protein Meal Plans</li>
+                <li><span class="check">✓</span> + many more...</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+        <!-- Module 6 -->
+        <div class="accordion-item">
+          <div class="accordion-header">
+            <div class="accordion-title">
+              <span class="module-num">06</span>
+              <h4>Fatigue Management & Recovery</h4>
+            </div>
+            <div class="accordion-meta">
+              <span class="lesson-count">5 Lessons</span>
+              <span class="accordion-icon">▼</span>
+            </div>
+          </div>
+          <div class="accordion-content">
+            <div class="accordion-body">
+              <ul class="lesson-list">
+                <li><span class="check">✓</span> Fix Your Sleep: Complete Manual</li>
+                <li><span class="check">✓</span> Digestion & Gut Health Mechanism</li>
+                <li><span class="check">✓</span> Supplement Guide</li>
+                <li><span class="check">✓</span> Recovery optimization</li>
+                <li><span class="check">✓</span> Stress management for fitness</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+        <!-- Module 7 -->
+        <div class="accordion-item">
+          <div class="accordion-header">
+            <div class="accordion-title">
+              <span class="module-num">07</span>
+              <h4>🔥 BONUS: Business Secrets (Road to 6 Figures)</h4>
+            </div>
+            <div class="accordion-meta">
+              <span class="lesson-count">EXCLUSIVE</span>
+              <span class="accordion-icon">▼</span>
+            </div>
+          </div>
+          <div class="accordion-content">
+            <div class="accordion-body">
+              <ul class="lesson-list">
+                <li><span class="check">✓</span> How to Go from DIY Graduate to ₹1-3 Lakhs/Month Organically</li>
+                <li><span class="check">✓</span> Building your personal brand</li>
+                <li><span class="check">✓</span> Client acquisition strategies</li>
+                <li><span class="check">✓</span> Scaling your coaching business</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Features -->
+  <section class="section features" id="features">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag">What's Included</span>
+        <h2>Everything You Get <span class="gradient-text">Inside The Programme</span></h2>
+      </div>
+
+      <div class="features-grid">
+        <div class="glass-card feature-card reveal">
+          <div class="feature-icon">📚</div>
+          <h4>50+ Video Lessons</h4>
+          <p>Comprehensive training covering nutrition, training, and mindset.</p>
+        </div>
+
+        <div class="glass-card feature-card reveal">
+          <div class="feature-icon">🍳</div>
+          <h4>15+ Diet Templates</h4>
+          <p>Veg & Non-Veg meal plans from 1300 to 2400 calories.</p>
+        </div>
+
+        <div class="glass-card feature-card reveal">
+          <div class="feature-icon">📖</div>
+          <h4>Recipe Cookbooks</h4>
+          <p>Delicious, macro-friendly recipes that don't taste like diet food.</p>
+        </div>
+
+        <div class="glass-card feature-card reveal">
+          <div class="feature-icon">🏋️</div>
+          <h4>Exercise Library</h4>
+          <p>Complete exercise database with proper form demonstrations.</p>
+        </div>
+
+        <div class="glass-card feature-card reveal">
+          <div class="feature-icon">📊</div>
+          <h4>Calorie Library</h4>
+          <p>Indian food database for easy calorie tracking.</p>
+        </div>
+
+        <div class="glass-card feature-card reveal">
+          <div class="feature-icon">💼</div>
+          <h4>Business Module</h4>
+          <p>Turn your knowledge into a 6-figure coaching business.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Pricing -->
+  <section class="section pricing" id="pricing">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag">Limited Time Offer</span>
+        <h2>Invest in Your <span class="gradient-text">Transformation Today</span></h2>
+      </div>
+
+      <div class="pricing-card reveal">
+        <span class="pricing-badge">80% OFF</span>
+        <h3>The DIY Programme</h3>
+        <p class="subtitle">Complete Transformation System</p>
+
+        <div class="price-wrapper">
+          <div class="original-price">₹34,999</div>
+          <div class="current-price"><span>₹</span>6,999</div>
+        </div>
+
+        <ul class="pricing-features">
+          <li><span class="check">✓</span> 10+ Comprehensive Modules</li>
+          <li><span class="check">✓</span> 50+ Expert Video Lessons</li>
+          <li><span class="check">✓</span> 15+ Diet Plan Templates</li>
+          <li><span class="check">✓</span> Complete Recipe Cookbooks</li>
+          <li><span class="check">✓</span> Exercise & Calorie Libraries</li>
+          <li><span class="check">✓</span> Weekly Sunday Webinars</li>
+          <li><span class="check">✓</span> BONUS: Business Secrets Module</li>
+          <li><span class="check">✓</span> Lifetime Access + Updates</li>
+        </ul>
+
+        <a href="https://ekanshtanejafitness.newzenler.com/courses/the-diy-programme/buy"
+          class="btn btn-primary btn-large" target="_blank">
+          Claim Your Spot Now
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M5 12h14M12 5l7 7-7 7" />
+          </svg>
+        </a>
+
+        <div class="guarantee-badge">
+          <span class="icon">🛡️</span>
+          <span class="text"><strong>100% Money-Back Guarantee</strong> — Transform or get a full refund!</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="section faq" id="faq">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag">FAQ</span>
+        <h2>Got <span class="gradient-text">Questions?</span></h2>
+      </div>
+
+      <div class="faq-accordion reveal">
+        <div class="faq-item">
+          <div class="faq-header">
+            <h4>What makes this different from other fitness courses?</h4>
+            <span class="faq-icon">+</span>
+          </div>
+          <div class="faq-content">
+            <div class="faq-body">
+              The DIY Programme uses our unique 4 Pillar Integration Method that combines nutrition, training, recovery,
+              and mindset in a way no other course does. Plus, you get practical tools like recipe books and meal plans,
+              not just theory.
+            </div>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <div class="faq-header">
+            <h4>Is this suitable for beginners?</h4>
+            <span class="faq-icon">+</span>
+          </div>
+          <div class="faq-content">
+            <div class="faq-body">
+              Absolutely! The course is designed to take you from zero knowledge to complete mastery. We start with the
+              basics and progressively build your understanding.
+            </div>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <div class="faq-header">
+            <h4>How long do I have access to the content?</h4>
+            <span class="faq-icon">+</span>
+          </div>
+          <div class="faq-content">
+            <div class="faq-body">
+              Lifetime access! Once you enroll, you'll have permanent access to all course materials, including any
+              future updates we add at no extra cost.
+            </div>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <div class="faq-header">
+            <h4>Are there vegetarian diet plans available?</h4>
+            <span class="faq-icon">+</span>
+          </div>
+          <div class="faq-content">
+            <div class="faq-body">
+              Yes! We have extensive vegetarian meal plans ranging from 1300 to 2000+ calories. We also have special
+              diet plans for occasions like Navratri.
+            </div>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <div class="faq-header">
+            <h4>What if it doesn't work for me?</h4>
+            <span class="faq-icon">+</span>
+          </div>
+          <div class="faq-content">
+            <div class="faq-body">
+              We offer a 100% money-back guarantee. If you implement the strategies and don't see results, we'll refund
+              every rupee. No questions asked.
+            </div>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <div class="faq-header">
+            <h4>Can I use this to become a fitness coach?</h4>
+            <span class="faq-icon">+</span>
+          </div>
+          <div class="faq-content">
+            <div class="faq-body">
+              Yes! Our exclusive Business Secrets module teaches you exactly how to go from DIY graduate to earning ₹1-3
+              Lakhs per month as a fitness coach.
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Final CTA -->
+  <section class="section cta-section">
+    <div class="container">
+      <div class="cta-content reveal">
+        <h2>Ready to <span class="gradient-text">Transform Your Life?</span></h2>
+        <p>Join 2,500+ students who have already mastered the 4 Pillar Integration Method.</p>
+        <a href="#pricing" class="btn btn-primary btn-large">
+          Start Your Transformation
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M5 12h14M12 5l7 7-7 7" />
+          </svg>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-content">
+        <div class="footer-brand">
+          <a href="#" class="logo">ETF</a>
+          <p>Ekansh Taneja Fitness — Helping you build sustainable fitness habits through science-based methods.</p>
+          <div class="social-links">
+            <a href="#" aria-label="Instagram">📷</a>
+            <a href="#" aria-label="YouTube">▶️</a>
+            <a href="#" aria-label="Twitter">🐦</a>
+          </div>
+        </div>
+
+        <div class="footer-links">
+          <h4>Quick Links</h4>
+          <ul>
+            <li><a href="#curriculum">Curriculum</a></li>
+            <li><a href="#testimonials">Success Stories</a></li>
+            <li><a href="#pricing">Pricing</a></li>
+            <li><a href="#faq">FAQ</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-links">
+          <h4>Support</h4>
+          <ul>
+            <li><a href="#">Contact Us</a></li>
+            <li><a href="#">Help Center</a></li>
+            <li><a href="#">Privacy Policy</a></li>
+            <li><a href="#">Terms of Service</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-links">
+          <h4>Resources</h4>
+          <ul>
+            <li><a href="#">Free Guides</a></li>
+            <li><a href="#">Blog</a></li>
+            <li><a href="#">Podcast</a></li>
+            <li><a href="#">Community</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>© 2024 Ekansh Taneja Fitness. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Sticky CTA Bar (Mobile) -->
+  <div class="sticky-cta" id="stickyCta">
+    <div class="sticky-cta-content">
+      <div class="sticky-price">
+        <span class="sticky-original">₹34,999</span>
+        <span class="sticky-current">₹6,999</span>
+      </div>
+      <a href="https://ekanshtanejafitness.newzenler.com/courses/the-diy-programme/buy" class="btn btn-primary"
+        target="_blank">
+        Get Access Now
+      </a>
+    </div>
+  </div>
+
+  <!-- Exit Intent Popup -->
+  <div class="exit-popup-overlay" id="exitPopup">
+    <div class="exit-popup">
+      <button class="exit-popup-close" id="exitPopupClose">&times;</button>
+      <div class="exit-popup-content">
+        <div class="exit-popup-emoji">😢</div>
+        <h3>Wait! Don't Leave Yet!</h3>
+        <p class="exit-popup-subtitle">We see you're about to leave...</p>
+        <div class="exit-popup-offer">
+          <span class="offer-badge">🎁 EXCLUSIVE OFFER</span>
+          <h4>Get an Extra <span class="gradient-text">10% OFF</span></h4>
+          <p>Use code <strong>STAYNOW</strong> at checkout</p>
+          <div class="exit-popup-price">
+            <span class="exit-original">₹34,999</span>
+            <span class="exit-final">₹6,299</span>
+          </div>
+        </div>
+        <a href="https://ekanshtanejafitness.newzenler.com/courses/the-diy-programme/buy"
+          class="btn btn-primary btn-large" target="_blank">
+          Claim My Extra Discount
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M5 12h14M12 5l7 7-7 7" />
+          </svg>
+        </a>
+        <p class="exit-popup-note">This offer expires in <span id="exitCountdown">5:00</span></p>
+      </div>
+    </div>
+  </div>
+
+  <!-- Scripts -->
+  <script src="script.js"></script>
+</body>
+
+</html>
