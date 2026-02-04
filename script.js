@@ -3,6 +3,9 @@
 // Interactive JavaScript
 // ============================================
 
+// Initialize page loader immediately
+initPageLoader();
+
 document.addEventListener('DOMContentLoaded', () => {
   // Initialize all features
   initHeaderScroll();
@@ -856,4 +859,50 @@ function initExitIntent() {
       hideExitPopup();
     }
   });
+}
+
+// ============================================
+// PAGE LOADER
+// ============================================
+function initPageLoader() {
+  const loader = document.getElementById('pageLoader');
+  const loaderBar = document.getElementById('loaderBar');
+  const loaderPercent = document.getElementById('loaderPercent');
+
+  if (!loader) return;
+
+  let progress = 0;
+  const duration = 2000; // 2 seconds total
+  const interval = 20; // Update every 20ms
+  const increment = 100 / (duration / interval);
+
+  const progressInterval = setInterval(() => {
+    progress += increment * (0.5 + Math.random()); // Random speed variation
+
+    if (progress >= 100) {
+      progress = 100;
+      clearInterval(progressInterval);
+
+      // Complete the loading
+      loaderBar.style.width = '100%';
+      loaderPercent.textContent = '100%';
+
+      // Fade out loader after a short delay
+      setTimeout(() => {
+        loader.classList.add('loaded');
+        document.body.style.overflow = 'auto';
+
+        // Remove loader from DOM after animation
+        setTimeout(() => {
+          loader.remove();
+        }, 600);
+      }, 300);
+    } else {
+      loaderBar.style.width = progress + '%';
+      loaderPercent.textContent = Math.round(progress) + '%';
+    }
+  }, interval);
+
+  // Prevent scrolling while loading
+  document.body.style.overflow = 'hidden';
 }
